@@ -1,4 +1,4 @@
-/* 오르막 역세권 3D — CesiumJS. 지형은 분석에 쓴 5 m DEM(terrain.bin)을 그대로 쓴다. 모든 수치는 분석 산출물(data/*.json)에서 읽는다. */
+/* 오르막 역세권 3D — CesiumJS. 지형은 분석에 쓴 5 m DEM을 웹 표시용 격자(약 18 m, terrain.bin)로 줄여 쓴다. 모든 수치는 분석 산출물(data/*.json)에서 읽는다. */
 const D = {}; let viewer, EX = 2, K = 1, SCENE = 1, SEL = null, DUR = 1.6;
 const $ = (q) => document.querySelector(q);
 const C = Cesium, col = (h, a = 1) => C.Color.fromCssColorString(h).withAlpha(a);
