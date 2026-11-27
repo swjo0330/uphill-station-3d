@@ -95,7 +95,7 @@ function panel2() {
   const cxp = S2.cx.filter((c) => c.ppm);
   if (SCENE === 4) {
     $("#legend").innerHTML = `<b>④ 기둥 높이 = 실거래 단가(만원/㎡) · 색 = ${S2.CM === "z" ? "단지 고도" : "귀가 − 출근 시간"}</b>` + (S2.CM === "z" ? ZT.map((t, i) => `<span class="d" style="background:${ZC[i]}"></span>${t}`).join("") : [["귀가가 더 빠름", "#1c7ed6"], ["거의 같음", "#f1f3f5"], ["0.25–1분 더", "#ffc078"], ["1–2분 더", "#f76707"], ["2분 이상 더", "#c92a2a"]].map(([t, c]) => `<span class="d" style="background:${c}"></span>${t}`).join(""));
-    $("#card").innerHTML = `<h2>집값을 가르는 건 오르막이 아니라 높이였다</h2><div class="sm">서울 ${f0(dec.clusters)}개 단지 · 2024–2025년 실거래 ${f0(dec.n)}건 · 같은 법정동 안에서 비교</div>
+    $("#card").innerHTML = `<h2>오르막 방향이 아니라, 단지가 놓인 높이가 집값을 가른다</h2><div class="sm">서울 ${f0(dec.clusters)}개 단지 · 2024–2025년 실거래 ${f0(dec.n)}건 · 같은 법정동 안에서 비교</div>
       <div class="big"><div><b style="color:#c92a2a">${sg(dec.b_z * 10, 1)}%</b><span>단지가 10 m 높아질 때마다 단가</span></div><div><b style="color:#5b6474">${sg(dec.b_A * 100, 1)}%</b><span>귀가가 1분 더 걸릴 때 (차이 없음, p=${dec.p_A.toFixed(2)})</span></div></div>
       <table><tr><td>역 출입구가 10 m 높은 곳에 있으면</td><td>${sg(el.b_zex * 10, 1)}%</td></tr><tr><td>역에서 집까지 10 m 더 올라가야 하면</td><td>${sg(el.b_dz * 10, 1)}%</td></tr><tr><td>동네(반경 500 m) 전체가 10 m 높으면</td><td>−3.0%</td></tr><tr><td>주변보다 단지만 10 m 높으면</td><td>−1.3%</td></tr></table>
       <div class="note">단지가 얼마나 높은 곳에 있는지를 함께 따지면, 퇴근길 오르막이 길다는 이유만으로 값이 더 내려가지는 않았다. 역이 높은 곳에 있는 동네도 비슷한 폭으로 쌌다.</div>`;
