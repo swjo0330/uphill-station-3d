@@ -1,0 +1,28 @@
+{
+"type": "FeatureCollection",
+"name": "stations",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "sname": "고려대", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.036013, 37.590378 ] } },
+{ "type": "Feature", "properties": { "sname": "길음", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.024853, 37.60316 ] } },
+{ "type": "Feature", "properties": { "sname": "돌곶이", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.056493, 37.610566 ] } },
+{ "type": "Feature", "properties": { "sname": "동묘앞", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.016547, 37.572925 ] } },
+{ "type": "Feature", "properties": { "sname": "먹골", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.077652, 37.611442 ] } },
+{ "type": "Feature", "properties": { "sname": "미아사거리", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.030092, 37.613185 ] } },
+{ "type": "Feature", "properties": { "sname": "보문", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.019444, 37.585152 ] } },
+{ "type": "Feature", "properties": { "sname": "북한산보국문", "has_heavy": false }, "geometry": { "type": "Point", "coordinates": [ 127.008174, 37.61218 ] } },
+{ "type": "Feature", "properties": { "sname": "상월곡", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.048272, 37.606238 ] } },
+{ "type": "Feature", "properties": { "sname": "석계", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.065839, 37.614808 ] } },
+{ "type": "Feature", "properties": { "sname": "성신여대입구", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.016503, 37.592547 ] } },
+{ "type": "Feature", "properties": { "sname": "솔샘", "has_heavy": false }, "geometry": { "type": "Point", "coordinates": [ 127.013841, 37.620166 ] } },
+{ "type": "Feature", "properties": { "sname": "신설동", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.024433, 37.575522 ] } },
+{ "type": "Feature", "properties": { "sname": "신이문", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.06729, 37.601638 ] } },
+{ "type": "Feature", "properties": { "sname": "안암", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.029278, 37.586269 ] } },
+{ "type": "Feature", "properties": { "sname": "월곡", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.041455, 37.60192 ] } },
+{ "type": "Feature", "properties": { "sname": "정릉", "has_heavy": false }, "geometry": { "type": "Point", "coordinates": [ 127.013355, 37.602829 ] } },
+{ "type": "Feature", "properties": { "sname": "창신", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.015247, 37.579804 ] } },
+{ "type": "Feature", "properties": { "sname": "태릉입구", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.075672, 37.617692 ] } },
+{ "type": "Feature", "properties": { "sname": "한성대입구", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.005962, 37.588514 ] } },
+{ "type": "Feature", "properties": { "sname": "혜화", "has_heavy": true }, "geometry": { "type": "Point", "coordinates": [ 127.001953, 37.582138 ] } }
+]
+}
