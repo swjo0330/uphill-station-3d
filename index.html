@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오르막 역세권 3D — 성북구·서울</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/cesium@1.124.0/Build/Cesium/Widgets/widgets.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">오르막 역세권 3D <span>①–③ 성북구 · ④–⑥ 서울 25개 구</span></div>
+  <nav id="scenes">
+    <button data-s="1" class="on">① 원이 깨지는 순간</button>
+    <button data-s="2">② 한 단지의 세 경로</button>
+    <button data-s="3">③ 오르막과 단가</button>
+    <em class="sep">서울 확장</em>
+    <button data-s="4">④ 높이와 집값</button>
+    <button data-s="5">⑤ 역세권 착시</button>
+    <button data-s="6">⑥ 같은 길, 다른 시간</button>
+  </nav>
+</header>
+<aside id="left">
+  <h3>분석 레이어</h3>
+  <div id="layers"></div>
+  <h3>3D 지형·지표면</h3>
+  <label class="row">지형 높이 과장 <b id="exv">×2.0</b></label>
+  <input type="range" id="exag" min="1" max="4" step="0.5" value="2">
+  <div id="terr"></div>
+  <h3>배경지도</h3>
+  <div class="seg" id="base"><button data-b="sat" class="on">위성</button><button data-b="light">밝은 지도</button><button data-b="none">없음</button></div>
+  <div id="scenwrap"><h3>보행 시나리오</h3>
+  <div class="seg" id="scen"><button data-k="1" class="on">일반</button><button data-k="0.7">고령자 −30%</button></div></div>
+  <p class="src src-sb">지형: 서울시 1:5,000 등고선으로 만든 5 m DEM(검증 RMSE 2.4 m)<br>보행망: 서울시 도보 네트워크(2020) · 출입구·건물: OpenStreetMap<br>실거래: 국토교통부(2023–2025) · 표기: K-apt</p>
+  <p class="src src-s2">지형: 서울시 1:5,000 등고선으로 만든 5 m DEM (화면에는 약 12 m 격자로 줄여 표시)<br>보행망: 서울시 도보 네트워크(2020) · 지하철역 309곳<br>실거래: 서울 열린데이터광장(2024–2025) · 단지 2,857개</p>
+</aside>
+<div id="map"></div>
+<div id="legend"></div>
+<aside id="right">
+  <div id="card"></div>
+  <div id="chart1"></div>
+  <div id="chart2"></div>
+</aside>
+<section id="bottom">
+  <div id="profile"></div>
+  <div id="stats"></div>
+</section>
+<div id="tip"></div>
+<div id="loading">자료를 불러오는 중…</div>
+<script src="https://cdn.jsdelivr.net/npm/cesium@1.124.0/Build/Cesium/Cesium.js"></script>
+<script src="app.js"></script>
+<script src="app_seoul.js"></script>
+</body>
+</html>
